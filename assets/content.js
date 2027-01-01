@@ -2,7 +2,7 @@
 // New course: copy one block inside "courses", change the text, choose its "field", and give the "url" of its page. Leave "url" empty until the page exists.
 // New film: add a line inside "films" of its module: ["picture name in /assets/lessons","title","length"]
 window.SST={
- "email": "support@legacyportfolioplanner.com",
+ "email": "info@stevesystemstech.com",
  "whatsapp": "2348064169798",
  "waitlist": {
   "account": "2775143",
@@ -618,6 +618,11 @@ window.SST={
    "/privacy/",
    "Privacy notice",
    "How we use your details"
+  ],
+  [
+   "/login/",
+   "Log in",
+   "Open your course, reviewer access, learner records"
   ],
   [
    "/training/api-510/",
