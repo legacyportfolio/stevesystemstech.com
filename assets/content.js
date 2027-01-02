@@ -28,60 +28,60 @@ window.SST={
  ],
  "courses": [
   {
-   "title": "API 580: Risk-Based Inspection",
+   "title": "Risk-Based Inspection (RBI)",
    "text": "Video tutor and exam preparation. Twelve modules, 53 films, 3D labs and two mock exams.",
    "field": "inspection",
    "status": "In technical review",
    "image": "/assets/img/bundle.webp",
-   "url": "/training/api-580-rbi/"
+   "url": "/training/risk-based-inspection/"
   },
   {
-   "title": "API 510: Pressure Vessel Inspector",
+   "title": "Pressure Vessel Inspection",
    "text": "Exam preparation for people who inspect, repair and re-rate pressure vessels in service.",
    "field": "inspection",
    "status": "Register your interest",
    "image": "/assets/img/vessel.webp",
-   "url": "/training/api-510/"
+   "url": "/training/pressure-vessel-inspection/"
   },
   {
-   "title": "API 570: Piping Inspector",
+   "title": "Piping Inspection",
    "text": "Exam preparation for people who inspect, repair and re-rate process piping in service.",
    "field": "inspection",
    "status": "Register your interest",
    "image": "/assets/img/piping.webp",
-   "url": "/training/api-570/"
+   "url": "/training/piping-inspection/"
   },
   {
-   "title": "API 653: Aboveground Storage Tank Inspector",
+   "title": "Aboveground Storage Tank Inspection",
    "text": "Exam preparation for people who inspect, repair and rebuild storage tanks.",
    "field": "inspection",
    "status": "Register your interest",
    "image": "/assets/img/tank.webp",
-   "url": "/training/api-653/"
+   "url": "/training/storage-tank-inspection/"
   },
   {
-   "title": "API 571: Corrosion and Materials",
+   "title": "Damage Mechanisms: Corrosion and Materials",
    "text": "Learn how plant metals are damaged, what the damage looks like and how to find it.",
    "field": "inspection",
    "status": "Register your interest",
    "image": "/assets/img/corrosion.webp",
-   "url": "/training/api-571/"
+   "url": "/training/damage-mechanisms/"
   },
   {
-   "title": "API 577: Welding Inspection and Metallurgy",
+   "title": "Welding Inspection and Metallurgy",
    "text": "Learn how plant welds are made, tested and judged, and what heat does to the metal.",
    "field": "inspection",
    "status": "Register your interest",
    "image": "/assets/img/welding.webp",
-   "url": "/training/api-577/"
+   "url": "/training/welding-inspection/"
   },
   {
-   "title": "API 936: Refractory Personnel",
+   "title": "Refractory Inspection",
    "text": "Exam preparation for people who install, test and inspect refractory linings.",
    "field": "inspection",
    "status": "Register your interest",
    "image": "/assets/img/refractory.webp",
-   "url": "/training/api-936/"
+   "url": "/training/refractory-inspection/"
   },
   {
    "title": "Asset Integrity Management Systems (AIMS)",
@@ -550,27 +550,27 @@ window.SST={
    "All courses and ways to learn"
   ],
   [
-   "/training/api-580-rbi/",
-   "API 580: Risk-Based Inspection",
+   "/training/risk-based-inspection/",
+   "Risk-Based Inspection (RBI)",
    "RBI course, exam preparation, video tutor"
   ],
   [
-   "/training/api-580-rbi/modules/",
+   "/training/risk-based-inspection/modules/",
    "RBI course: modules",
    "Twelve modules, 53 films"
   ],
   [
-   "/training/api-580-rbi/lab/",
+   "/training/risk-based-inspection/lab/",
    "RBI course: 3D lab",
    "Heat exchanger you can open and turn"
   ],
   [
-   "/training/api-580-rbi/toolkit/",
+   "/training/risk-based-inspection/toolkit/",
    "RBI course: toolkit",
    "Cards, handouts, calculators, dossier, mock exams"
   ],
   [
-   "/training/api-580-rbi/questions/",
+   "/training/risk-based-inspection/questions/",
    "RBI course: questions",
    "Enrolment, certificate, AI, standards"
   ],
@@ -625,33 +625,33 @@ window.SST={
    "Open your course, reviewer access, learner records"
   ],
   [
-   "/training/api-510/",
-   "API 510: Pressure Vessel Inspector",
+   "/training/pressure-vessel-inspection/",
+   "Pressure Vessel Inspection",
    "Exam preparation for people who inspect, repair and re-rate pressure vessels in service."
   ],
   [
-   "/training/api-570/",
-   "API 570: Piping Inspector",
+   "/training/piping-inspection/",
+   "Piping Inspection",
    "Exam preparation for people who inspect, repair and re-rate process piping in service."
   ],
   [
-   "/training/api-653/",
-   "API 653: Aboveground Storage Tank Inspector",
+   "/training/storage-tank-inspection/",
+   "Aboveground Storage Tank Inspection",
    "Exam preparation for people who inspect, repair and rebuild storage tanks."
   ],
   [
-   "/training/api-571/",
-   "API 571: Corrosion and Materials",
+   "/training/damage-mechanisms/",
+   "Damage Mechanisms: Corrosion and Materials",
    "Learn how plant metals are damaged, what the damage looks like and how to find it."
   ],
   [
-   "/training/api-577/",
-   "API 577: Welding Inspection and Metallurgy",
+   "/training/welding-inspection/",
+   "Welding Inspection and Metallurgy",
    "Learn how plant welds are made, tested and judged, and what heat does to the metal."
   ],
   [
-   "/training/api-936/",
-   "API 936: Refractory Personnel",
+   "/training/refractory-inspection/",
+   "Refractory Inspection",
    "Exam preparation for people who install, test and inspect refractory linings."
   ],
   [
